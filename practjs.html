@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Interactivo de JavaScript</title>
+    <link rel="stylesheet" href="practjs.css">
+</head>
+<body>
+    <header class="header">
+        <h1>🧠 Menú Interactivo de JavaScript</h1>
+        <p>Aprende conceptos básicos de JavaScript de forma interactiva</p>
+    </header>
+
+    <main class="container">
+        <section class="info-section">
+            <h2>📚 Conceptos Explicados</h2>
+            <div class="concepts-grid">
+                <div class="concept-card">
+                    <h3>Variables</h3>
+                    <p>Almacenan datos usando var, let o const</p>
+                    <code>var nombre = "Reynaldo Loz";</code>
+                </div>
+                <div class="concept-card">
+                    <h3>Operaciones</h3>
+                    <p>Matemáticas y concatenación de strings</p>
+                    <code>var suma = 5 + 3;</code>
+                </div>
+                <div class="concept-card">
+                    <h3>Condicionales</h3>
+                    <p>Tomar decisiones con if-else</p>
+                    <code>if (edad >= 18) { /* código */ }</code>
+                </div>
+                <div class="concept-card">
+                    <h3>Bucles</h3>
+                    <p>Repetir código con while y for</p>
+                    <code>while (condición) { /* repetir */ }</code>
+                </div>
+                <div class="concept-card">
+                    <h3>Funciones</h3>
+                    <p>Bloques de código reutilizables</p>
+                    <code>function saludar() { alert("Hola"); }</code>
+                </div>
+                <div class="concept-card">
+                    <h3>Métodos String</h3>
+                    <p>Manipulación de texto</p>
+                    <code>"texto".toUpperCase()</code>
+                </div>
+            </div>
+        </section>
+
+        <section class="controls-section">
+            <h2>🎮 Controles Interactivos</h2>
+            <div class="controls-grid">
+                <button onclick="sumaBasica()" class="control-btn">
+                    ➕ Suma Básica
+                </button>
+                <button onclick="calculadoraAvanzada()" class="control-btn">
+                    🧮 Calculadora
+                </button>
+                <button onclick="infoPersonal()" class="control-btn">
+                    👤 Info Personal
+                </button>
+                <button onclick="juegoAdivinanza()" class="control-btn">
+                    🎯 Adivinar Número
+                </button>
+                <button onclick="mostrarCreditos()" class="control-btn">
+                    ℹ️ Créditos
+                </button>
+                <button onclick="limpiarConsola()" class="control-btn secondary">
+                    🧹 Limpiar Consola
+                </button>
+            </div>
+        </section>
+
+        <section class="output-section">
+            <h2>📊 Resultados</h2>
+            <div id="output" class="output-container">
+                <p>Los resultados aparecerán aquí y en la consola...</p>
+                <p>Presiona F12 para abrir la consola del desarrollador</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 - Ejemplo Educativo de JavaScript (MENU BAR)</p>
+         <p>© 2007 - Reynaldo Loz </p>
+    </footer>
+
+    <script src="practjs.js"></script>
+</body>
+</html>
